@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="horror_dark">#0D0D0D</color>
+    <color name="horror_red">#8B0000</color>
+    <color name="horror_blood">#4A0000</color>
+    <color name="horror_grey">#333333</color>
+    <color name="horror_text">#CCCCCC</color>
+</resources>

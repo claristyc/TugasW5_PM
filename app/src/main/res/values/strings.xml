@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Form Login</string>
+    <string name="horror_title">VOID</string>
+    <string name="horror_subtitle">Abandon all hope, ye who enter here</string>
+    <string name="horror_email_hint">Soul Identity (Email)</string>
+    <string name="horror_password_hint">Secret Curse (Password)</string>
+    <string name="horror_login_button">SUMMON</string>
+    <string name="horror_forgot_password">Lost your way?</string>
+    <string name="blood_drip_description">Blood dripping from the top of the screen</string>
+    <string name="horror_bg_description">Creepy text background</string>
+
+    <string name="reg_title">RITUAL</string>
+    <string name="reg_subtitle">Bind your soul to the void</string>
+    <string name="reg_name_hint">True Name</string>
+    <string name="reg_confirm_password_hint">Re-cast Curse</string>
+    <string name="reg_gender_label">Vessel Type (Gender)</string>
+    <string name="reg_male">Male</string>
+    <string name="reg_female">Female</string>
+    <string name="reg_hobby_label">Forbidden Arts (Hobbies - select 3)</string>
+    <string name="reg_hobby_1">Necromancy</string>
+    <string name="reg_hobby_2">Haunting</string>
+    <string name="reg_hobby_3">Rituals</string>
+    <string name="reg_hobby_4">Ghost Hunting</string>
+    <string name="reg_origin_label">Origin Realm</string>
+    <string name="reg_button">CONTRACT</string>
+    <string name="reg_dialog_title">Final Warning</string>
+    <string name="reg_dialog_message">Are you sure you want to surrender your identity?</string>
+    <string name="reg_dialog_yes">I Accept</string>
+    <string name="reg_dialog_no">I Fear</string>
+    <string name="error_empty">Field cannot be empty</string>
+    <string name="error_email">Invalid soul identity</string>
+    <string name="error_password_match">Curses do not align</string>
+    <string name="error_hobby">Must choose at least 3 arts</string>
+    <string name="long_press_toast">The abyss acknowledges your patience...</string>
+</resources>

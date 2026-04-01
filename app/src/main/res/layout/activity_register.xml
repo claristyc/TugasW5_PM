@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/horror_dark"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/register_main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="32dp"
+        tools:ignore="VisualLintTextFieldSize,VisualLintButtonSize,VisualLintContrast">
+
+        <ImageView
+            android:id="@+id/ivHorrorBgReg"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:alpha="0.1"
+            android:contentDescription="@string/horror_bg_description"
+            android:scaleType="centerCrop"
+            android:src="@drawable/horror_text_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/horror_text_bg" />
+
+        <ImageView
+            android:id="@+id/ivBloodDripReg"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:alpha="0.5"
+            android:contentDescription="@string/blood_drip_description"
+            android:scaleType="fitXY"
+            android:src="@drawable/blood_dripping"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/blood_dripping" />
+
+        <TextView
+            android:id="@+id/tvTitleReg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:letterSpacing="0.2"
+            android:text="@string/reg_title"
+            android:textColor="@color/horror_red"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSubtitleReg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/reg_subtitle"
+            android:textColor="@color/horror_text"
+            android:textSize="12sp"
+            android:textStyle="italic"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTitleReg" />
+
+        <!-- 01 Complete Form: Name -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilName"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="32dp"
+            android:hint="@string/reg_name_hint"
+            android:textColorHint="@color/horror_grey"
+            app:boxStrokeColor="@color/horror_red"
+            app:hintTextColor="@color/horror_red"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvSubtitleReg">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/horror_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 01 Complete Form: Email -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilEmailReg"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="32dp"
+            android:hint="@string/horror_email_hint"
+            android:textColorHint="@color/horror_grey"
+            app:boxStrokeColor="@color/horror_red"
+            app:hintTextColor="@color/horror_red"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilName">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etEmailReg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress"
+                android:textColor="@color/horror_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 01 Complete Form: Password -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPasswordReg"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="32dp"
+            android:hint="@string/horror_password_hint"
+            android:textColorHint="@color/horror_grey"
+            app:boxStrokeColor="@color/horror_red"
+            app:hintTextColor="@color/horror_red"
+            app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/horror_red"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilEmailReg">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPasswordReg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:textColor="@color/horror_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 01 Complete Form: Confirm Password -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilConfirmPassword"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="32dp"
+            android:hint="@string/reg_confirm_password_hint"
+            android:textColorHint="@color/horror_grey"
+            app:boxStrokeColor="@color/horror_red"
+            app:hintTextColor="@color/horror_red"
+            app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/horror_red"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilPasswordReg">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:textColor="@color/horror_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 03 Selection Controls: Gender (RadioGroup) -->
+        <TextView
+            android:id="@+id/tvGenderLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/reg_gender_label"
+            android:textColor="@color/horror_red"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilConfirmPassword" />
+
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvGenderLabel">
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reg_male"
+                android:textColor="@color/horror_text"
+                android:buttonTint="@color/horror_red" />
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="@string/reg_female"
+                android:textColor="@color/horror_text"
+                android:buttonTint="@color/horror_red" />
+        </RadioGroup>
+
+        <!-- 03 Selection Controls: Hobbies (Checkbox) -->
+        <TextView
+            android:id="@+id/tvHobbyLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/reg_hobby_label"
+            android:textColor="@color/horror_red"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rgGender" />
+
+        <LinearLayout
+            android:id="@+id/llHobbies"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvHobbyLabel">
+
+            <CheckBox
+                android:id="@+id/cbHobby1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reg_hobby_1"
+                android:textColor="@color/horror_text"
+                android:buttonTint="@color/horror_red" />
+
+            <CheckBox
+                android:id="@+id/cbHobby2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reg_hobby_2"
+                android:textColor="@color/horror_text"
+                android:buttonTint="@color/horror_red" />
+
+            <CheckBox
+                android:id="@+id/cbHobby3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reg_hobby_3"
+                android:textColor="@color/horror_text"
+                android:buttonTint="@color/horror_red" />
+
+            <CheckBox
+                android:id="@+id/cbHobby4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reg_hobby_4"
+                android:textColor="@color/horror_text"
+                android:buttonTint="@color/horror_red" />
+        </LinearLayout>
+
+        <!-- 04 Spinner: Origin Realm -->
+        <TextView
+            android:id="@+id/tvOriginLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/reg_origin_label"
+            android:textColor="@color/horror_red"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/llHobbies" />
+
+        <Spinner
+            android:id="@+id/spinnerOrigin"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:backgroundTint="@color/horror_red"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvOriginLabel" />
+
+        <!-- 05 Button: Submit with Long Press -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="32dp"
+            android:backgroundTint="@color/horror_blood"
+            android:text="@string/reg_button"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            app:cornerRadius="4dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/spinnerOrigin" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
